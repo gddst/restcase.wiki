@@ -1,1 +1,10 @@
-Welcome to the restcase wiki!
+执行属性：
+
+动态用例：
+    根据api模板，动态生成。
+
+调试用例：
+    不可重复执行。
+
+测试用例：
+    可重复的，具备setup，teardown属性。
